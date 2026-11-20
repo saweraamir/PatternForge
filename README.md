@@ -11,7 +11,16 @@ communicating through the domain dataclasses.
 
 ## Install
 
-From the repository root:
+Create and activate a virtual environment first:
+
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+On macOS/Linux, use `python3 -m venv .venv` and `source .venv/bin/activate`.
+
+From the repository root (with the venv active):
 
 ```bash
 pip install -e ".[dev]"
