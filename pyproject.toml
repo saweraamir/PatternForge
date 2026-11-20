@@ -18,3 +18,7 @@ patternforge = "patternforge.cli:main"
 
 [tool.setuptools.packages.find]
 include = ["patternforge*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
